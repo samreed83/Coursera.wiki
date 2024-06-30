@@ -7,5 +7,5 @@
 [Python for Data Science, AI, & Development Certificate.pdf](https://github.com/user-attachments/files/16042754/Python.for.Data.Science.AI.Development.Certificate.pdf)
 
 [Databases and SQL for Data Science with Python Certificate.pdf](https://github.com/user-attachments/files/16042755/Databases.and.SQL.for.Data.Science.with.Python.Certificate.pdf)
-# # ## # 
+
 [Python Project for Data Science.pdf](https://github.com/user-attachments/files/16042756/Python.Project.for.Data.Science.pdf)
